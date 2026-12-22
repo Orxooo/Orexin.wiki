@@ -2,7 +2,7 @@
 
 让 Mac 在工作时保持唤醒，在任务结束后安心休息。
 
-[下载 Preview](https://github.com/Orxooo/Orexin/releases/tag/v0.1.0-preview) · [中文 README](https://github.com/Orxooo/Orexin#readme) · [English](https://github.com/Orxooo/Orexin/blob/main/README.en.md) · [问答区](https://github.com/Orxooo/Orexin/discussions/categories/q-a)
+[下载 Preview](https://github.com/Orxooo/Orexin/releases/tag/v0.1.0-preview) · [中文 README](https://github.com/Orxooo/Orexin/blob/main/docs/i18n/README.zh-Hans.md) · [English](https://github.com/Orxooo/Orexin/blob/main/README.md) · [问答区](https://github.com/Orxooo/Orexin/discussions/categories/q-a)
 
 ## 从这里开始
 
@@ -35,8 +35,8 @@ Wi-Fi 名称依赖 macOS 定位权限。Cisco VPN 条件只使用系统公开的
 
 ## 继续了解
 
-- [完整功能、适用条件和限制](https://github.com/Orxooo/Orexin/blob/main/FEATURES.md)
-- [构建与贡献指南](https://github.com/Orxooo/Orexin/blob/main/CONTRIBUTING.md)
+- [完整功能、适用条件和限制](https://github.com/Orxooo/Orexin/blob/main/docs/FEATURES.md)
+- [构建与贡献指南](https://github.com/Orxooo/Orexin/blob/main/.github/CONTRIBUTING.md)
 - [安全说明](https://github.com/Orxooo/Orexin/blob/main/SECURITY.md)
 - [问题报告](https://github.com/Orxooo/Orexin/issues/new/choose)
 - [想法交流](https://github.com/Orxooo/Orexin/discussions/categories/ideas)
